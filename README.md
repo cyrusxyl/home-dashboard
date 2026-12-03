@@ -11,10 +11,10 @@ Aggregated camera dashboard for two Yi Home Dome Guard cameras, served from a Ra
 
 ## Access
 
-- **Local network:** `http://192.168.1.217:8080`
-- **Remote (Tailscale):** `http://raspberrypi.tail80333c.ts.net:8080`
+- **Local network:** `http://mini.local:8080`
+- **Remote (Tailscale):** `http://mini.time-copperhead.ts.net:8080`
 
-The Pi launcher at `http://192.168.1.217` (port 80) also links to this dashboard.
+The launcher at `http://mini.local` (port 80) also links to this dashboard.
 
 ## Pi Setup
 
